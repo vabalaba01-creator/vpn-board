@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Вход</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700;800&display=swap"><style>
+:root{--bg:#f4f3ee;--card:#fff;--ink:#1c1b17;--mut:#6d6a60;--line:#dfddd3;--y:#ffd83d;--yi:#1c1b17}
+@media(prefers-color-scheme:dark){:root{--bg:#171611;--card:#211f19;--ink:#f3f1e8;--mut:#a5a193;--line:#37342b}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:400 15px/1.45 Onest,system-ui,sans-serif}
+.w{max-width:1280px;margin:auto;padding:28px 20px 60px}h1{font-size:clamp(28px,5vw,44px);line-height:1.05;letter-spacing:-.03em;margin:0 0 8px;font-weight:800}
+.sub{color:var(--mut);margin:0 0 20px;max-width:64ch}
+.bar{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px;align-items:center}
+button,select,input{font:inherit;color:inherit}.f{border:1px solid var(--line);background:none;border-radius:99px;padding:7px 13px;cursor:pointer}
+.f[aria-pressed=true]{background:var(--y);color:var(--yi);border-color:var(--y);font-weight:600}
+input,select{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:9px 12px}input{flex:1;min-width:200px}
+:focus-visible{outline:3px solid var(--y);outline-offset:2px}
+.g{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:16px;margin-top:18px}
+.c{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;display:flex;flex-direction:column;gap:10px;min-width:0}
+.top{display:flex;justify-content:space-between;gap:8px;color:var(--mut);font-size:13px}.v{font-size:30px;font-weight:800;letter-spacing:-.03em;line-height:1}
+.v small{font-size:14px;font-weight:500;letter-spacing:0;color:var(--mut)}.x{font-size:13px;color:var(--mut)}
+.x b{background:var(--y);color:var(--yi);border-radius:5px;padding:1px 6px}h2{font-size:19px;line-height:1.2;margin:2px 0 0;letter-spacing:-.01em}
+p{margin:0}.l{font-weight:600}.m{display:flex;gap:12px;flex-wrap:wrap;font-size:13px;color:var(--mut);font-variant-numeric:tabular-nums}
+.b{margin-top:auto;display:flex;gap:8px;flex-wrap:wrap;padding-top:6px}.b a,.b button{border:1px solid var(--line);background:none;border-radius:10px;padding:8px 12px;text-decoration:none;color:inherit;cursor:pointer}
+.b button{background:var(--ink);color:var(--card);border-color:var(--ink)}.b select{padding:8px;flex:1;min-width:110px}
+.c{container-type:inline-size}.g{align-items:start}.n{font-size:13px;color:var(--mut)}.b a.go{background:var(--ink);color:var(--card);border-color:var(--ink)}
+iframe{width:100%;height:calc(54px + 125cqw);flex:none;border:0;border-radius:10px;background:#fff}.e{color:var(--mut);padding:40px 0}
+a.f{text-decoration:none;color:inherit}a.f[aria-current]{background:var(--y);color:var(--yi);border-color:var(--y);font-weight:600}
+section{margin-top:44px}.c,.r p,li{overflow-wrap:anywhere;min-width:0}section>h2{font-size:26px;margin-bottom:12px}h3{font-size:18px;margin:0}ol,ul{margin:0;padding-left:20px}li{margin:5px 0}
+.big{font-size:20px;line-height:1.4;max-width:62ch;font-weight:500}.r{display:grid;grid-template-columns:44px 1fr;gap:12px;padding:10px 0;border-top:1px solid var(--line);max-width:80ch}.r b{font-size:20px}
+.t{white-space:pre-line}.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:28px}details summary{cursor:pointer;font-weight:600}.c a{color:inherit}.ch{border:1px solid var(--line);border-radius:14px;background:var(--card);margin-top:10px}.ch summary{padding:14px 16px;display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;list-style:none}.ch summary::-webkit-details-marker{display:none}.ch summary b{flex:1;min-width:200px}
+.bd{padding:2px 16px 16px;max-width:78ch;overflow-wrap:anywhere}.bd h3{margin:16px 0 4px}.bd p,.bd ul{margin:8px 0}.st{font-size:13px;border-radius:99px;padding:2px 10px;border:1px solid var(--line)}.st.g1{background:var(--y);color:var(--yi);border-color:var(--y)}.bt{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.bt>*{border:1px solid var(--line);background:none;border-radius:10px;padding:8px 12px;text-decoration:none;color:inherit;cursor:pointer}
+form{display:flex;gap:8px;max-width:460px;margin-top:18px}form button{border:0;background:var(--y);color:var(--yi);border-radius:10px;padding:9px 16px;font-weight:600;cursor:pointer}[hidden]{display:none!important}</style></head>
+<body><main class="w">
+<div id="lock"><h1>Вход</h1><p class="sub">Сайт закрыт паролем.</p><form id="fm"><input id="pw" type="password" autocomplete="current-password" placeholder="Пароль" aria-label="Пароль" required><button>Открыть</button></form><p id="er" role="alert"></p></div>
+<div id="app" hidden><div class="bar"><button class="f" data-v="board" aria-pressed="true">Залетевшее</button><button class="f" data-v="work" aria-pressed="false">Рабочее</button><button class="f" id="out">Выйти</button></div><h1 id="h">Залетевшее про VPN</h1><div id="board" hidden><p class="sub" id="b_sub"></p><div class="bar" id="b_types"></div>
+<div class="bar"><input id="b_q" type="search" placeholder="Поиск по хуку, автору, идее" aria-label="Поиск"><select id="b_s" aria-label="Сортировка">
+<option value="views">По просмотрам</option><option value="x">Во сколько раз выше обычного</option><option value="shares">По репостам</option><option value="comments">По комментариям</option><option value="likes">По лайкам</option><option value="date">Сначала новые</option></select>
+<select id="b_st" aria-label="Статус"><option value="">Любой статус</option><option>Берём</option><option>В работе</option><option>Готово</option><option>Не наше</option></select></div>
+<div class="g" id="b_g"></div></div><div id="work" hidden><p class="sub" id="sub"></p><div class="bar" id="tabs"></div><div class="bar"><input id="q" type="search" placeholder="Поиск по всем текстам" aria-label="Поиск"></div><div id="l"></div></div></div></main>
+<script>
+const $=i=>document.getElementById(i),E=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])),B=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
+let D,T='Сценарии';
+const inl=s=>E(s).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/https?:\/\/[^\s<)»]+/g,u=>`<a href="${u}" target="_blank" rel="noopener">${u.length>60?u.slice(0,57)+'…':u}</a>`);
+const md=t=>{let h='',u=0;for(const x of t.split('\n')){const li=/^\s*[-*] /.test(x);if(u&&!li){h+='</ul>';u=0}if(li){if(!u){h+='<ul>';u=1}h+='<li>'+inl(x.replace(/^\s*[-*] /,''))+'</li>'}else if(/^#+ /.test(x))h+='<h3>'+inl(x.replace(/^#+ /,''))+'</h3>';else if(/^-{3,}$/.test(x))h+='<hr>';else if(x.trim())h+='<p>'+inl(x)+'</p>'}return h+(u?'</ul>':'')};
+async function open_(pw){const b=await(await fetch('data.enc?'+Date.now())).json(),k0=await crypto.subtle.importKey('raw',new TextEncoder().encode(pw.trim()),'PBKDF2',false,['deriveKey']),k=await crypto.subtle.deriveKey({name:'PBKDF2',hash:'SHA-256',salt:B(b.s),iterations:600000},k0,{name:'AES-GCM',length:256},false,['decrypt']);
+return JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({name:'AES-GCM',iv:B(b.i)},k,B(b.c))))}
+function draw(){const q=$('q').value.toLowerCase(),A=D.docs.filter(d=>d.status!='архив'),c={};A.forEach(d=>c[d.section]=(c[d.section]||0)+1);
+$('tabs').innerHTML=Object.keys(c).map(t=>`<button class="f" data-t="${E(t)}" aria-pressed="${!q&&t==T}">${E(t)} ${c[t]}</button>`).join('');
+const L=A.filter(d=>q?(d.title+' '+d.body).toLowerCase().includes(q):d.section==T);
+$('l').innerHTML=L.map(d=>`<details class="ch" data-i="${E(d.id)}"><summary><b>${E(d.title)}</b>${d.status?`<span class="st ${/^(брать|готов|правила)/.test(d.status)?'g1':''}">${E(d.status)}</span>`:''}<span class="n">${E(d.date||'')}</span></summary><div class="bd"></div></details>`).join('')||'<p class="e">Ничего не нашлось.</p>'}
+$('l').addEventListener('toggle',e=>{const x=e.target;if(!x.open||x.dataset.r)return;x.dataset.r=1;const d=D.docs.find(o=>o.id==x.dataset.i);x.querySelector('.bd').innerHTML=md(d.body)+`<div class="bt">${d.link?`<a href="${E(d.link)}" target="_blank" rel="noopener">Смотреть видео</a>`:''}${d.source?`<a href="${E(d.source)}" target="_blank" rel="noopener">Оригинал</a>`:''}<button data-c="${E(d.id)}">Скопировать текст</button></div>`},true);
+$('l').onclick=async e=>{const b=e.target.closest('[data-c]');if(b){await navigator.clipboard.writeText(D.docs.find(o=>o.id==b.dataset.c).body);b.textContent='Скопировано'}};
+$('tabs').onclick=e=>{const b=e.target.closest('[data-t]');if(b){T=b.dataset.t;$('q').value='';draw()}};$('q').oninput=draw;$('out').onclick=()=>{sessionStorage.clear();location.reload()};
+async function go(pw){try{D=await open_(pw)}catch(x){$('er').textContent=x.name=='OperationError'?'Пароль не подошёл.':'Не удалось загрузить. Обновите страницу.';sessionStorage.clear();return}
+sessionStorage.vpnPw=pw;$('lock').hidden=true;$('app').hidden=false;$('sub').textContent='Обновлено '+new Date(D.updated).toLocaleString('ru',{day:'numeric',month:'long',hour:'2-digit',minute:'2-digit'})+'. Новые записи и правки сохраняются сюда из чата.';draw();BOARD(D.reels||[]);document.title='Доска'}
+document.querySelectorAll('[data-v]').forEach(b=>b.onclick=()=>{document.querySelectorAll('[data-v]').forEach(x=>x.setAttribute('aria-pressed',x==b));$('board').hidden=b.dataset.v!='board';$('work').hidden=b.dataset.v!='work';$('h').textContent=b.dataset.v=='board'?'Залетевшее про VPN':'Рабочее'});
+function BOARD(R){
+const $=i=>document.getElementById(i),E=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const N=n=>n>=1e6?(n/1e6).toFixed(1).replace('.0','').replace('.',',')+' млн':n>=1e4?Math.round(n/1e3)+' тыс.':n.toLocaleString('ru');
+let D=R,T='Все',S={};try{S=JSON.parse(localStorage.vpnStatus||'{}')}catch(e){}
+const X=d=>d.views&&d.usual?d.views/d.usual:0,ST=['Берём','В работе','Готово','Не наше'];
+function draw(){const q=$('b_q').value.toLowerCase(),s=$('b_s').value,st=$('b_st').value;
+ const L=D.filter(d=>(T=='Все'||d.type==T)&&(!st||S[d.id]==st)&&(!q||[d.hook,d.author,d.what,d.why,d.idea].join(' ').toLowerCase().includes(q)))
+ .sort((a,b)=>s=='date'?b.date.localeCompare(a.date):s=='x'?X(b)-X(a):(b[s]||0)-(a[s]||0)||b.likes-a.likes);
+ $('b_g').innerHTML=L.map(d=>{const u='https://www.instagram.com/'+(d.type=='Карусель'?'p':'reel')+'/'+d.id+'/',x=X(d);
+ return `<article class="c" data-id="${E(d.id)}"><div class="top"><span>${E(d.type)}${d.sec?' · '+d.sec+' с':''}</span><span>${new Date(d.date+'T12:00').toLocaleDateString('ru',{day:'numeric',month:'short',year:'numeric'})}</span></div>
+ <div class="v">${d.views?N(d.views)+' <small>просмотров</small>':N(d.likes)+' <small>лайков</small>'}</div>
+ <div class="x">${x?`<b>×${x>=10?Math.round(x).toLocaleString('ru'):x.toFixed(1).replace('.',',')}</b> к обычным ≈${N(d.usual)}`:'Просмотры не сняты'}</div>
+ <h2>${E(d.hook)}</h2><p>${E(d.what)}</p><p><span class="l">Почему залетело.</span> ${E(d.why)}</p><p><span class="l">Как переделать.</span> ${E(d.idea)}</p>
+ <div class="m"><span>@${E(d.author)}</span>${d.views?`<span>${N(d.likes)} лайков</span>`:''}<span>${N(d.comments)} комм.</span>${d.shares?`<span>${N(d.shares)} репостов</span>`:''}</div>
+ ${d.noembed?'<p class="n">Instagram не разрешает показывать этот ролик на других сайтах.</p>':''}<div class="b">${d.noembed?`<a class="go" href="${u}" target="_blank" rel="noopener">Открыть в Instagram</a>`:`<button data-p="${u}embed/">Смотреть</button><a href="${u}" target="_blank" rel="noopener">Instagram</a>`}<select aria-label="Статус ролика"><option value="">Статус</option>${ST.map(o=>`<option${S[d.id]==o?' selected':''}>${o}</option>`).join('')}</select></div></article>`}).join('')||'<p class="e">Ничего не нашлось. Сбросьте фильтр или поиск.</p>'}
+function tabs(){const c={};D.forEach(d=>c[d.type]=(c[d.type]||0)+1);$('b_types').innerHTML=['Все',...Object.keys(c).sort((a,b)=>c[b]-c[a])].map(t=>`<button class="f" aria-pressed="${t==T}" data-t="${E(t)}">${E(t)} ${t=='Все'?D.length:c[t]}</button>`).join('')}
+$('b_types').onclick=e=>{const b=e.target.closest('[data-t]');if(b){T=b.dataset.t;tabs();draw()}};
+$('b_q').oninput=$('b_s').onchange=$('b_st').onchange=draw;
+$('b_g').onclick=e=>{const b=e.target.closest('[data-p]');if(!b)return;const c=b.closest('.c'),f=c.querySelector('iframe');document.querySelectorAll('.c iframe').forEach(o=>{o.closest('.c').querySelector('[data-p]').textContent='Смотреть';o.remove()});if(!f){const i=document.createElement('iframe');i.src=b.dataset.p;i.title='Ролик';i.allow='autoplay; encrypted-media; fullscreen';c.querySelector('h2').before(i);b.textContent='Свернуть'}};
+$('b_g').onchange=e=>{const id=e.target.closest('.c').dataset.id;if(e.target.value)S[id]=e.target.value;else delete S[id];localStorage.vpnStatus=JSON.stringify(S);if($('b_st').value)draw()};
+const l=D.map(x=>x.added).sort().pop();$('b_sub').textContent=`${D.length} публикаций из Instagram.${l?' Цифры сняты '+new Date(l+'T12:00').toLocaleDateString('ru')+'.':''} Статусы сохраняются только в этом браузере.`;tabs();draw()}
+$('fm').onsubmit=e=>{e.preventDefault();$('er').textContent='Открываю…';go($('pw').value)};if(sessionStorage.vpnPw)go(sessionStorage.vpnPw);
+</script></body></html>
